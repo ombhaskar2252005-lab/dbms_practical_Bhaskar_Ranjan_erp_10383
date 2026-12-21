@@ -2,7 +2,7 @@
 
 **Name:** Bhaskar Ranjan  
 **Roll Number:** RU-25-10383 
-**Database Platform:** PostgreSQL (write your installed version)
+**Database Platform:** PostgreSQL
 
 ## Practicals attempted
 
